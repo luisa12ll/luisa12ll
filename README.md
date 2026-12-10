@@ -76,8 +76,7 @@ Sou estudante de **Engenharia de Software** na Universidade de Brasília (UnB) e
 ## 🌸 GitHub Stats:
 
 <div align="center">
-  <img height="170" alt="Estatísticas da Luísa no GitHub" src="./profile/stats.svg" />
-  <img height="170" alt="Linguagens mais usadas" src="./profile/top-langs.svg" />
+  <img width="59%" alt="Estatísticas da Luísa no GitHub" src="./profile/stats.svg" /> <img width="39%" alt="Linguagens mais usadas" src="./profile/top-langs.svg" />
   <br/>
   <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=luisa12ll&theme=rose_pine&hide_border=true&ring=ff9fd8&fire=ff9fd8&currStreakLabel=ff9fd8" />
 </div>
