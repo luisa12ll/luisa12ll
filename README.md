@@ -7,7 +7,6 @@
 ### Olá, eu sou a Luísa! 👋
 
 Sou estudante de **Engenharia de Software** na Universidade de Brasília (UnB) e Técnica em Informática pelo Instituto Federal de Brasília (IFB). Minha paixão é a tecnologia e o desenvolvimento de software, com experiência em projetos **Front-end** e **Back-end**. Atualmente, estou direcionando meus estudos e minha carreira para a área de **Segurança da Informação** 🛡️. Meu objetivo é unir o conhecimento de desenvolvimento full stack com as melhores práticas de *Secure Coding* e *DevSecOps*, criando aplicações que não sejam apenas funcionais e eficientes, mas também seguras. Estou sempre em busca de novos desafios e oportunidades para evoluir como uma desenvolvedora com foco em segurança.
-<p align="left">
 <div align="center">
    <a href="mailto:luisasouzalinda90@gmail.com">
     <img 
@@ -39,8 +38,8 @@ Sou estudante de **Engenharia de Software** na Universidade de Brasília (UnB) e
             src="https://custom-icon-badges.demolab.com/github/stars/luisa12ll?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
         />
     </a>
-    
-</p>
+</div>
+</div>
 
 ---
 
@@ -76,14 +75,20 @@ Sou estudante de **Engenharia de Software** na Universidade de Brasília (UnB) e
 
 ## 🌸 GitHub Stats:
 
-![Luísa's GitHub Stats](https://github-readme-stats.vercel.app/api?username=luisa12ll&show_icons=true&theme=rose_pine&hide_border=true&title_color=ff9fd8&icon_color=ff9fd8&text_color=fef6f9)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=luisa12ll&layout=compact&theme=rose_pine&hide_border=true&title_color=ff9fd8&text_color=fef6f9)
-![GitHub Streak](https://streak-stats.demolab.com?user=luisa12ll&theme=rose_pine&hide_border=true&ring=ff9fd8&fire=ff9fd8&currStreakLabel=ff9fd8)
+<div align="center">
+  <img height="170" alt="Estatísticas da Luísa no GitHub" src="./profile/stats.svg" />
+  <img height="170" alt="Linguagens mais usadas" src="./profile/top-langs.svg" />
+  <br/>
+  <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=luisa12ll&theme=rose_pine&hide_border=true&ring=ff9fd8&fire=ff9fd8&currStreakLabel=ff9fd8" />
+</div>
 
 ---
 
-
 ## 🐍 Minhas Contribuições
 
-![Snake animation](https://github.com/luisa12ll/luisa12ll/blob/output/github-contribution-grid-snake-dark.svg)
-
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisa12ll/luisa12ll/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Animação da cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/luisa12ll/luisa12ll/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
