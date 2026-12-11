@@ -6,7 +6,7 @@
 
 ### Olá, eu sou a Luísa! 👋
 
-Sou estudante de **Engenharia de Software** na Universidade de Brasília (UnB), Técnica em Informática pelo Instituto Federal de Brasília (IFB) e fiz residência em **Inteligência Artificial** na Hardware BR. Trabalho no encontro entre **IA e Segurança da Informação** 🛡️: construo agentes e pipelines com LLMs e cuido para que sejam confiáveis e seguros, com defesa contra *prompt injection*, validação de saída e o princípio do menor privilégio. Venho do desenvolvimento full stack, com projetos **Front-end** e **Back-end**, e levo para a IA as boas práticas de *Secure Coding* e *DevSecOps*. Estou sempre em busca de novos desafios para evoluir como desenvolvedora de IA com foco em segurança.
+Sou estudante de Engenharia de Software na Universidade de Brasília (UnB), Técnica em Informática pelo Instituto Federal de Brasília (IFB) e fiz residência em Inteligência Artificial na Hardware BR. Trabalho no encontro entre IA e Segurança da Informação 🛡️: construo agentes e pipelines com LLMs e cuido para que sejam confiáveis e seguros, com defesa contra prompt injection, validação de saída e o princípio do menor privilégio. Venho do desenvolvimento full stack, com projetos Front-end e Back-end, e levo para a IA as boas práticas de Secure Coding e DevSecOps. Estou sempre em busca de novos desafios para evoluir como desenvolvedora de IA com foco em segurança.
 <div align="center">
    <a href="mailto:luisasouzalinda90@gmail.com">
     <img 
